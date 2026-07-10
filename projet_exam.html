@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Odyssée USSEIN</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("C:\\Users\\filsd\\Downloads\\SDF.jpg"); /* Zone 0 */
+            background-size: cover;
+        }
+        header img { width: 100px; } /* Zone 1 */
+        marquee { color: red; font-weight: bold; } /* Zone 2 */
+        nav a { margin: 10px; text-decoration: none; }
+        .content { display: flex; }
+        .description { width: 50%; padding: 20px; } /* Zone 7 */
+        .image { width: 50%; } /* Zone 8 */
+        form { margin-top: 20px; } /* Zone 9 */
+    </style>
+</head>
+<body>
+
+    <!-- Zone 1 : Logo -->
+    <header>
+        <img src="logo.png" alt="Logo">
+    </header>
+
+    <!-- Zone 2 : Texte défilant -->
+    <marquee behavior="alternate">Bienvenue sur le site du conseil USSEIN</marquee>
+
+    <!-- Zones 3-6 : Navigation -->
+    <nav>
+        <a href="index.html">Accueil</a> <!-- Zone 3 -->
+        <a href="page1.html">Page 1</a> <!-- Zone 4 -->
+        <a href="page2.html">Page 2</a> <!-- Zone 5 -->
+        <a href="page3.html">Page 3</a> <!-- Zone 6 -->
+    </nav>
+
+    <!-- Zone 7 et 8 -->
+    <div class="content">
+        <div class="description">
+            <p>Ceci est une description liée à l'image affichée.</p>
+        </div>
+        <div class="image">
+            <img src="image.jpg" alt="Illustration">
+        </div>
+    </div>
+
+    <!-- Zone 9 : Formulaire -->
+    <form>
+        <label>Nom :</label><br>
+        <input type="text" name="nom"><br>
+        <label>Prénom :</label><br>
+        <input type="text" name="prenom"><br>
+        <label>Email :</label><br>
+        <input type="email" name="email"><br>
+        <label>Commentaire :</label><br>
+        <textarea name="commentaire"></textarea><br>
+        <button type="submit">Envoyer</button>
+    </form>
+
+</body>
+</html>
+
